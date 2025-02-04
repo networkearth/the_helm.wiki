@@ -1,3 +1,4 @@
 Welcome to the the helm!
 
-![operating model](https://github.com/networkearth/the_helm/blob/main/drawings/network_earth_operating_model.png)
+- The [Operating Model](https://github.com/networkearth/the_helm/wiki/Operating-Model)
+- The [Bounty Process](https://github.com/networkearth/the_helm/wiki/Bounty-Process)
