@@ -70,7 +70,7 @@ A bounty in Network Earth starts as an idea and evolves through a structured wor
 
 ---
 
-### The Network Earth Operating Model
+## The Network Earth Operating Model
 
 The bounty process outlined above is divided into four categories of work, as defined in the operating model below. Research at Network Earth begins with management-oriented questions but can evolve into various types of work, depending on what is needed to answer those questions or enhance the quality of the answers Network Earth can provide.
 
