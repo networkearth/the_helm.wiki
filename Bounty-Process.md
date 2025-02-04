@@ -24,7 +24,7 @@ A bounty in Network Earth starts as an idea and evolves through a structured wor
 - In the case of a forward move this write up should also include a recommendation on:
   - Who the desired audience for this research is
   - Likely publications/repositories to target to disseminate the research
-- **Status:** `Validated / Rejected`
+- **Status:** `In Background Checks`
 
 ---
 
@@ -38,7 +38,7 @@ A bounty in Network Earth starts as an idea and evolves through a structured wor
   - **Do we have the data/tools needed?**
   - **Do we need funding to proceed?**  
 - If infeasible, bounty is **held** until blockers are removed.
-- **Status:** `Bounty Ready for Execution`
+- **Status:** `In Method Development`
 
 ---
 
@@ -57,7 +57,7 @@ A bounty in Network Earth starts as an idea and evolves through a structured wor
 - The final report is:
   - **Saved to Helm Git**
   - **Linked back to the GitHub issue**  
-- **Status:** `Completed`
+- **Status:** `Under Review`
 
 ---
 
