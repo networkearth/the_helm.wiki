@@ -8,3 +8,5 @@ Welcome to the the helm!
 - [Unassigned Bounties](https://github.com/orgs/networkearth/projects/2/views/2)
 - [Completed Research](https://github.com/orgs/networkearth/projects/2/views/3)
 
+For any questions feel free to reach out to Marcel Gietzmann-Sanders at marcelsanders96@gmail.com. :) 
+
