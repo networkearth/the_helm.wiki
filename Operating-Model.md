@@ -4,7 +4,7 @@
 
 The [bounty process](https://github.com/networkearth/the_helm/wiki/Bounty-Process) is divided into four categories of work, as defined in the operating model above. Research at Network Earth begins with management-oriented questions but can evolve into various types of work, depending on what is needed to answer those questions or enhance the quality of the answers Network Earth can provide.
 
-## How Bounties Accumulate Value
+## How Bounties Build Network Earth
 
 The value of behavioral modeling lies in enabling more targeted and effective fisheries management. By understanding how fish occupy their environment, we can fish more selectively, reducing unintended entanglements in management. Differentiating substocks based on their movement patterns allows for stock-specific strategies, minimizing risk while maximizing sustainability. The more precisely we understand species behavior and life cycles, the more refined, efficient, and adaptive our management can be.  
 
