@@ -5,6 +5,7 @@ Welcome to the the helm!
 - The [Bounty Process](https://github.com/networkearth/the_helm/wiki/Bounty-Process)
 - How to [Join!](https://github.com/networkearth/the_helm/wiki/Join-Us!)
 - [Active Bounties](https://github.com/orgs/networkearth/projects/2/views/1)
+- [Pillars](https://github.com/networkearth/the_helm/wiki/Pillars)
 - [Unassigned Bounties](https://github.com/orgs/networkearth/projects/2/views/2)
 - [Completed Research](https://github.com/orgs/networkearth/projects/2/views/3)
 
