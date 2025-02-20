@@ -1,0 +1,2 @@
+- [ ] How does application development fit in above simple management questions that can be addressed in papers?
+- [ ] Let's pull in the pillars and link the value propositions we've found so far there
