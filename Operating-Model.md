@@ -2,9 +2,11 @@
 
 ![operating model](https://github.com/networkearth/the_helm/blob/main/drawings/network_earth_operating_model.png)
 
-The [bounty process](https://github.com/networkearth/the_helm/wiki/Bounty-Process) is divided into four categories of work, as defined in the operating model above. Research at Network Earth begins with management-oriented questions but can evolve into various types of work, depending on what is needed to answer those questions or enhance the quality of the answers Network Earth can provide.
+### The Bounty Process
 
-## How Bounties Build Network Earth
+The [bounty process](https://github.com/networkearth/the_helm/wiki/Bounty-Process) is divided into four categories of work, as defined in the operating model above. Research at Network Earth begins with management or fisheries practice oriented questions but can evolve into various types of work, depending on what is needed to answer those questions or enhance the quality of the answers Network Earth can provide.
+
+### How Bounties Build Network Earth
 
 The value of behavioral modeling lies in enabling more targeted and effective fisheries management. By understanding how fish occupy their environment, we can fish more selectively, reducing unintended entanglements in management. Differentiating substocks based on their movement patterns allows for stock-specific strategies, minimizing risk while maximizing sustainability. The more precisely we understand species behavior and life cycles, the more refined, efficient, and adaptive our management can be.  
 
@@ -14,4 +16,6 @@ Embedded in this philosophy is an acknowledgment that **models do not stand alon
 
 While work within Network Earth moves through individual bounties, these efforts are not isolated. Each bounty contributes to the refinement of the **underlying pillars** and the **peripheral systems**—data pipelines, applications, and decision-support tools—that grow around them. Over time, this creates an **accumulation of work**, not just a series of one-off solutions. Network Earth is not simply a provider of recommendations but a continuously evolving framework for differentiation, ensuring that each effort builds upon the last, making fisheries management more precise, adaptive, and effective with every iteration.  
 
+### **Why Bounties and Pillars?**  
 
+Network Earth balances **long-term direction with flexible participation** through a structure of **pillars and bounties**. **Pillars** provide grounding—defining core areas of research, infrastructure, and development that guide sustained progress. They ensure continuity and keep efforts aligned with larger goals. **Bounties**, on the other hand, create an **open and dynamic way to contribute**. By structuring work into discrete, well-scoped tasks, bounties allow individuals to engage at their own capacity—whether through small, focused contributions or deeper, sustained involvement. This approach fosters an **open-source style model**, where collaboration drives both immediate progress and long-term innovation.
