@@ -75,6 +75,10 @@ But now you have a clear research question, a justification, and you know you're
 
 ---
 
+## Get a Review!
+
+---
+
 ## Step 4: Defining Success
 
 At the end of all of this you'll want to have a convincing argument that you've achieved the goals and objectives set out in your introduction. So a question you want to ask yourself right now is what you'll need to make such a convincing argument and how that argument will be structured. This is because whatever research/development you do will need to fill out the points of this argument so you'd better know ahead of time what you're aiming at! 
@@ -91,6 +95,10 @@ Congrats! You've just outlined the first part of your discussion section!
 
 ---
 
+## Get a Review!
+
+--- 
+
 ## Step 5: Developing a Research Plan
 
 > _What you've got so far:_
@@ -104,6 +112,10 @@ Writing up methods is all about starting high level and then repeatedly asking y
 To that end you should start by just sorting out the high level actions that need to be taken and any decision points that might come up (for example if you're going to need to select between different kinds of equipment or do different kinds of modeling depending on what comes up). Then fill in the details (sub tasks, definitions, etc.) based off of that "give a recipe to someone else" question. 
 
 Write it out as an outline with lots of detail because once again you'll be able to give that outline to something like ChatGPT to give you a first draft to start with. Then once you've got the draft just edit until you're happy with what you've got. 
+
+---
+
+## Get a Review!
 
 ---
 
