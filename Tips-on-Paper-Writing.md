@@ -88,6 +88,7 @@ It's important then at this stage to consider:
 1. Who you're trying to convince
 2. What compels them
 3. The main points in your argument
+4. The limitations of the approach (you can only be compelling when you know the boundaries of what it is you do)
 
 Then as with everything we've done so far draft out a rough outline of what this argument would look like and its necessary components. Then ask yourself repeatedly what could be seen as a weakness and fill in how you'd go about resolving that weakness until you have the outline of what would be a bulletproof argument that you've achieved your goals. 
 
