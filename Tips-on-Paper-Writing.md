@@ -2,6 +2,18 @@
 
 Writing a research paper is not a task reserved for the end of a project. Instead, it is a continuous and iterative process that evolves alongside your research. A paper should be a catalyst for your research, not a byproduct that comes at the end. 
 
+# Before You Start Research/Development
+
+Our objectives here are to:
+- Clarify our research/development objects 
+- Obtain a very clear definition of success and what's required to make it compelling
+- Create a detailed plan of action to de-risk our efforts/expenditure
+
+What we'll end up with:
+- An introduction
+- A methods section
+- The outline of our discussion
+
 ---
 
 ## Step 1: Laying Out Your Research Question
@@ -63,10 +75,27 @@ But now you have a clear research question, a justification, and you know you're
 
 ---
 
-## Step 4: Developing a Research Plan
+## Step 4: Defining Success
+
+At the end of all of this you'll want to have a convincing argument that you've achieved the goals and objectives set out in your introduction. So a question you want to ask yourself right now is what you'll need to make such a convincing argument and how that argument will be structured. This is because whatever research/development you do will need to fill out the points of this argument so you'd better know ahead of time what you're aiming at! 
+
+It's important then at this stage to consider:
+
+1. Who you're trying to convince
+2. What compels them
+3. The main points in your argument
+
+Then as with everything we've done so far draft out a rough outline of what this argument would look like and its necessary components. Then ask yourself repeatedly what could be seen as a weakness and fill in how you'd go about resolving that weakness until you have the outline of what would be a bulletproof argument that you've achieved your goals. 
+
+Congrats! You've just outlined the first part of your discussion section!
+
+---
+
+## Step 5: Developing a Research Plan
 
 > _What you've got so far:_
 > 1. A 🔥 introduction
+> 2. An outline of the argument to be made in the discussion
 
 As with any kind of project where you can end up expending a lot of precious time and money it's very important to de-risk as much as you can on paper before getting started - and that means created a detailed development/research plan! Which means before you've even started your research you should have already written both an introduction and a methods section. 
 
@@ -78,12 +107,21 @@ Write it out as an outline with lots of detail because once again you'll be able
 
 ---
 
-## Step 5: Executing Your Research
+# Executing Your Research/Development
+
+---
 
 > _What you've got so far:_
 > 1. A 🔥 introduction
-> 2. A detailed plan of action (methods section)
+> 2. An outline of the argument to be made in the discussion
+> 3. A detailed plan of action (methods section)
 
-With your plan in place, execute your research systematically. What's important here, with regards to writing a paper, is that you keep close track of _how_ you did everything in as much detail as possible. You'll be coming back to fill in more detail in your methods and you'll need to speak to your results so keeping very careful records of everything you do is very important. The recommendation then is to document everything you do in a running journal. 
+With your plan in place, execute your research systematically. What's important here, with regards to writing a paper, is that you keep close track of _how_ you did everything in as much detail as possible. You'll be coming back to fill in more detail in your methods and you'll need to speak to your results so keeping very careful records of everything you do is very important. Everything should relate back to aspects of that "argument outline" you built - so if there's new stuff make sure you update your outline to match. 
+
+The other thing you want to keep track of are any "next steps" that could come out of this research and development. Just jot them down with a quick description so you can add them to your discussion later. 
 
 ---
+
+
+
+
