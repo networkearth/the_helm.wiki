@@ -5,4 +5,4 @@ Network Earth seeks to empower sustainably minded fishermen by working with them
 3. Fishermen have a long history of actively participating in solutions, not just reacting to imposed policies.
 4. Ultimately, they are the end-users of any fisheries practice—responsible for implementing management strategies and directly impacted by their success or failure.
 
-For this reason, Network Earth must operate as an integrated collaborator in fisheries, working with fishing communities to generate the knowledge and strategies they need to build sustainable, thriving fisheries—ensuring that both ecological and economic goals are met.
+For this reason, Network Earth must operate as an integrated collaborator in fisheries, working with fishing communities to generate the knowledge and strategies they need to continue building sustainable, thriving fisheries—ensuring that both ecological and economic goals are met.
