@@ -5,7 +5,7 @@ Any organization only exists as part of an ecosystem of stakeholders. In the cas
 ### 1. Fishermen – The Primary Users  
 The ones who will actually implement and be affected by the strategies.
 - **Get:** Targeted fishing strategies, extensions to their knowledge, a voice in research.  
-- **Give:** Real-world expertise, testing and feedback, data for behavioral models.  
+- **Give:** Real-world expertise, testing and feedback, data for behavioral models, actually turn the strategies into impact. 
 
 ### 2. Behavioral Scientists – Research Partners 
 The ones who want to better understand the behavior that drives the strategies.
