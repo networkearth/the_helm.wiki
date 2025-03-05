@@ -2,10 +2,17 @@
 
 Any organization only exists as part of an ecosystem of stakeholders. In the case of Network Earth these are:
 
-### 1. Fishermen – The Primary Users  
+### 1. Fishermen and Assessors – The Primary Users  
 The ones who will actually implement and be affected by the strategies.
+
+#### a. Fishermen
 - **Get:** Targeted fishing strategies, extensions to their knowledge, a voice in research.  
 - **Give:** Real-world expertise, testing and feedback, data for behavioral models, actually turn the strategies into impact. 
+
+#### b. Assessors
+- **Get:** Research that enables more accurate assessments and more targeted policies
+- **Give:** Integration into policy making, context specific expertise, data for behavioral models
+
 
 ### 2. Behavioral Scientists – Research Partners 
 The ones who want to better understand the behavior that drives the strategies.
@@ -22,7 +29,7 @@ The ones who turn knowledge into practical applications.
 - **Get:** Real-world challenges, applied R&D opportunities, sustainability impact.  
 - **Give:** Technological innovations, practical tools, scalable solutions. 
 
-## 1. Fishermen - The Actual Users 
+## 1a. Fishermen - The Actual Users 
 
 
 Network Earth seeks to empower sustainably minded fishermen by working with them as partners, not just as recipients of research. This approach is based on several key observations:
@@ -33,6 +40,10 @@ Network Earth seeks to empower sustainably minded fishermen by working with them
 4. Ultimately, they are the end-users of any fisheries practice—responsible for implementing management strategies and directly impacted by their success or failure.
 
 For this reason, Network Earth must operate as an integrated collaborator in fisheries, working with fishing communities to generate the knowledge and strategies they need to continue building sustainable, thriving fisheries—ensuring that both ecological and economic goals are met.
+
+## 1b. Assessors - The Policy Advisors
+
+Sometimes the research will drive more targeted policy and accurate assessments as opposed to direct changes to fishing. In these cases it is the assessors that are the users of the research/applications (however the fishermen are still the ones directly effected). 
 
 ## 2. Behavioral Scientists – Research Partners
 
