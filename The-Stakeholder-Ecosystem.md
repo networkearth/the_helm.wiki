@@ -41,7 +41,7 @@ Network Earth seeks to empower sustainably minded fishermen by working with them
 
 For this reason, Network Earth must operate as an integrated collaborator in fisheries, working with fishing communities to generate the knowledge and strategies they need to continue building sustainable, thriving fisheries—ensuring that both ecological and economic goals are met.
 
-## 1b. Assessors - The Policy Advisors
+## 1b. Assessors - The Policy Makers
 
 Sometimes the research will drive more targeted policy and accurate assessments as opposed to direct changes to fishing. In these cases it is the assessors that are the users of the research/applications (however the fishermen are still the ones directly effected). 
 
